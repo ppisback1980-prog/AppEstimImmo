@@ -1,7 +1,7 @@
 # EstimImmo Android (Expo Go)
 
 Version mobile autonome d'EstimImmo. L'application interroge directement les API
-publiques, sans serveur WAMP, sans compte utilisateur et sans fichier DVF téléchargé.
+publiques.
 
 ## Dépôt GitHub et installation
 
